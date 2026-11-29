@@ -3,9 +3,16 @@
 #Module 13 Lab: First DataFrame — Retail Sales Explorer
 
 # Self-Assessment 
-# 1.
-# 2.
-# 3.
+
+# 1. A boolean filter asks a True/False question about every row, then keeps only the rows
+# where the answer is True.
+
+# 2. df["revenue"] returns a Series (a single column of values).
+# df[["revenue"]] returns a DataFrame (a table that has one column).
+# It matters when the next step expects a table, or when a method behaves differently on a Series than on a DataFrame.
+
+# 3.Why I would choose pandas over Excel for this task is because this work is repeatable: one script reruns every filter, 
+# sort, and calculation the same way on new data, with each step written down.
  
 import os 
 import pandas as pd 
